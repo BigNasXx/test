@@ -1,1 +1,4 @@
-frfr
+Animal species: Anteater
+Avg height: 1.8-2.1 meters (6-7 feet) from nose to tail
+Avg weight 25-50 kilograms (55-110 pounds)
+Description:Anteaters are insect-eating mammals with long snouts and sticky tongues used to consume ants and termites.
