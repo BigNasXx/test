@@ -1,0 +1,4 @@
+Animal species: Giraffe
+Avg height: 4.3-5.8 meters (14-19 feet)
+Avg weight: 800-1200 Kilograms (1760-2650 pounds)
+Description: Giraffes are the tallest land animals on Earth, easily recognised by their long necks and spotted coats. they feed mainly on leaves high up in trees, especially acacias, and inhabit the savannas and open woodlands of Africa.
