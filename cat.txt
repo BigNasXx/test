@@ -3,3 +3,8 @@ Animal species Cat
 Avg height: 23-25 centimeters (9-10 inches) at the shoulder
 Avg Weight: 3.6-4.5 kilograms (8-10 pounds)
 Description: Domestic cats are small carnivorous mammals known for their agility, sharp claws, and independence.they are one of the most popular household pets and are skilled hunters, often preying on small rodents or insects.
+
+
+
+
+Random
